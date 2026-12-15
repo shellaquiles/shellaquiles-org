@@ -55,6 +55,12 @@
       <priority>0.8</priority>
    </url>
    <url>
+      <loc>https://shellaquiles.org/blog/la-tiendita-shellaquiles-tienda-oficial-de-la-comunidad</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
       <loc>https://shellaquiles.org/blog/pyquiles-al-pastor-el-curso-de-python-con-sabor-mexicano</loc>
       <lastmod>2026-04-21</lastmod>
       <changefreq>monthly</changefreq>
