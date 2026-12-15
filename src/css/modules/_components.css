@@ -1321,3 +1321,8 @@ html.light .p-tag {
     }
 }
 
+
+/* Tarjeta que ocupa todo el ancho del grid (bloque Tienda) */
+.editorial-card-wide {
+    grid-column: 1 / -1;
+}

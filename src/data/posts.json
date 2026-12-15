@@ -1,5 +1,23 @@
 [
   {
+    "id": "la-tiendita-shellaquiles-tienda-oficial-de-la-comunidad",
+    "title": "La Tiendita Shellaquiles: Tienda Oficial de la Comunidad Tech",
+    "slug": "la-tiendita-shellaquiles-tienda-oficial-de-la-comunidad",
+    "date": "2026-12-15",
+    "author": "pixelead0 & Shellaquiles.org",
+    "category": "PROYECTOS",
+    "tags": [
+      "tienda",
+      "merch-tech",
+      "material-educativo",
+      "python-cdmx",
+      "cloudflare-workers",
+      "mercado-pago",
+      "open-source"
+    ],
+    "excerpt": "La tienda oficial de Shellaquiles: material educativo y merch tech, pagos con Mercado Pago sobre un backend serverless y el 15% de cada compra para Python CDMX."
+  },
+  {
     "id": "hit-tazos-tech-trivia-cronologica-para-programadores",
     "title": "Hit-Tazos Tech: El Juego de Cartas y Trivia Cronológica para Programadores y Devs",
     "slug": "hit-tazos-tech-trivia-cronologica-para-programadores",
